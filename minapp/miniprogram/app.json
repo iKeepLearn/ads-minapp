@@ -1,0 +1,57 @@
+{
+    "pages": [
+        "pages/index/index",
+        "pages/my/index",
+        "pages/resource/index",
+        "pages/history/index"
+    ],
+    "window": {
+        "backgroundTextStyle": "light",
+        "navigationBarBackgroundColor": "#09838B",
+        "navigationBarTitleText": "文档下载",
+        "navigationStyle": "default",
+        "navigationBarTextStyle": "white"
+    },
+    "tabBar": {
+        "color": "#8a8a8a",
+        "selectedColor": "#09838B",
+        "borderStyle": "white",
+        "backgroundColor": "#fff",
+        "list": [{
+                "pagePath": "pages/index/index",
+                "iconPath": "images/home.png",
+                "selectedIconPath": "images/home-selected.png",
+                "text": "首页"
+            },
+            {
+                "pagePath": "pages/my/index",
+                "iconPath": "images/me.png",
+                "selectedIconPath": "images/me-selected.png",
+                "text": "我的"
+            }
+        ]
+    },
+    "sitemapLocation": "sitemap.json",
+    "subPackages": [{
+            "root": "admin/",
+            "name": "admin",
+            "pages": [
+                "index",
+                "resource/index",
+                "resource/add"
+            ]
+        }
+
+    ],
+    "usingComponents": {
+        "no-data": "/components/no-data/no-data",
+        "loading": "/components/loading/index"
+    },
+    "networkTimeout": {
+        "request": 8000,
+        "connectSocket": 20000,
+        "uploadFile": 20000,
+        "downloadFile": 20000
+    },
+    "debug": false
+}

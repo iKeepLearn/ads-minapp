@@ -1,0 +1,92 @@
+@font-face {
+  font-family: 'iconfont';
+  /* Project id 3753127 */
+  src: url('//at.alicdn.com/t/c/font_3753127_m151h6k3ss.woff2?t=1683787434811') format('woff2'),
+    url('//at.alicdn.com/t/c/font_3753127_m151h6k3ss.woff?t=1683787434811') format('woff'),
+    url('//at.alicdn.com/t/c/font_3753127_m151h6k3ss.ttf?t=1683787434811') format('truetype');
+}
+
+[class*="icon-"] {
+  font-family: "iconfont";
+  font-size: inherit;
+  font-style: normal;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.icon-complete:before {
+  content: "\e613";
+}
+
+.icon-divide:before {
+  content: "\e680";
+}
+
+.icon-pen:before {
+  content: "\e608";
+}
+
+.icon-forward:before {
+  content: "\e60f";
+}
+
+.icon-back:before {
+  content: "\e612";
+}
+
+.icon-forwardround:before {
+  content: "\e611";
+}
+
+.icon-backround:before {
+  content: "\e610";
+}
+
+.icon-book:before {
+  content: "\e64a";
+}
+
+.icon-down:before {
+  content: "\e600";
+}
+
+
+.icon-close:before {
+  content: "\e713";
+}
+
+.icon-share:before {
+  content: "\e624";
+}
+
+.icon-list:before {
+  content: "\e640";
+}
+
+.icon-loan:before {
+  content: "\e64c";
+}
+
+.icon-record:before {
+  content: "\e63d";
+}
+
+.icon-category:before {
+  content: "\e641";
+}
+
+.icon-work:before {
+  content: "\e647";
+}
+
+.icon-add:before {
+  content: "\e663";
+}
+
+.icon-pureadd:before {
+  content: "\e65b";
+}
+
+.icon-refresh:before {
+  content: "\e601";
+}

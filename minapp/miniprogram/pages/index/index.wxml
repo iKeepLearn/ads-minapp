@@ -1,0 +1,29 @@
+<view class="search-form flex align-center justify-between text-sm">
+    <view class="relative input-wrap">
+        <input class="search-input" value="{{search}}" placeholder="关键字" maxlength="26" bindinput="input" bindconfirm="search" confirm-type="search"></input>
+        <view class="reset" catchtap="reset" wx:if="{{search}}">重置</view>
+    </view>
+    <view class="search-btn" catchtap="search">搜索</view>
+</view>
+
+<scroll-view scroll-x class="tab">
+<view class="flex">
+    <view class="br-4 bg-white p-10 {{selectCategoryId==item.id?'text-brand-500':''}}" wx:for="{{category}}" wx:key="id" catch:tap="getListByCategory" data-id="{{item.id}}">{{item.name}}</view>
+</view>
+</scroll-view>
+
+
+<no-data wx:if="{{!!!list.length}}"></no-data>
+
+<view class="box mx-auto" wx:else>
+    <view class="flex w-full br-4 bg-white p-10 mt-10" wx:for="{{list}}" wx:key="id" catch:tap="viewDetail" data-id="{{item.id}}">
+        <image class="cover br-4 flex-shrink-0" src="{{item.icon}}"></image>
+        <view class="flex flex-column h-full justify-between ml-10 flex-grow-1">
+            <view class="font-s-14 font-w-800">{{item.name}}</view>
+            <div class="flex align-end justify-between flex-grow-1 mt-6">
+                <view class="font-s-12 text-gray-800">上传时间: {{item.createTime}}</view>
+                <view class="br-4 bg-brand-500 text-white px-4 py-2" catch:tap="viewDetail" data-id="{{item.id}}">在线预览</view>
+            </div>
+        </view>
+    </view>
+</view>

@@ -1,0 +1,39 @@
+@import './style/root.wxss';
+@import './style/color.wxss';
+@import './style/font.wxss';
+@import './style/icon.wxss';
+@import './style/layout.wxss';
+@import './style/border.wxss';
+@import './style/button.wxss';
+@import './style/marginpadding.wxss';
+@import './style/custom.wxss';
+@import 'iconfont.wxss';
+@import './style/modal.wxss';
+
+page {
+    background: #eaeee6;
+    padding-bottom: 30rpx;
+    font-size: 28rpx;
+    color: #020617;
+    font-family: Helvetica Neue, Helvetica, sans-serif;
+}
+
+view {
+    box-sizing: border-box;
+}
+
+.search-form {
+    height: 80rpx;
+    position: sticky;
+    top: 0;
+    background: #eaeee6;
+    z-index: 999;
+    padding: 10rpx 20rpx;
+}
+
+.search-input {
+    background: #fff;
+    width: 100%;
+    padding: 8rpx;
+    border-radius: 4rpx;
+}

@@ -1,0 +1,64 @@
+.br-2 {
+    border-radius: 4rpx;
+}
+
+.br-4 {
+    border-radius: 8rpx;
+}
+
+.br-5 {
+    border-radius: 10rpx;
+}
+
+.br-8 {
+    border-radius: 16rpx;
+}
+
+.border {
+    border-width: 2rpx;
+    border-style: solid;
+}
+
+.border-top {
+    border-top: 2rpx solid #eee;
+}
+
+.border-right {
+    border-right: 2rpx solid #eee;
+}
+
+.border-green {
+    border: 2rpx solid #01b26a;
+}
+
+.border-brand {
+    border-color: var(--color-brand);
+}
+
+.border-brand-300 {
+    border-color: var(--color-brand-300);
+}
+
+.border-amber {
+    border-color: var(--color-amber);
+}
+
+.border-blue {
+    border-color: var(--color-blue);
+}
+
+.border-red {
+    border-color: var(--color-red);
+}
+
+.border-gray-300 {
+    border-color: var(--color-gray-300);
+}
+
+.round {
+    border-radius: 5000rpx;
+}
+
+.border-bottom {
+    border-bottom: 2rpx solid rgba(202, 197, 197, 0.3);
+}

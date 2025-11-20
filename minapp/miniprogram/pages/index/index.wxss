@@ -1,0 +1,48 @@
+/**index.wxss**/
+
+page {
+    background: #f6f6f6;
+}
+
+.search-btn {
+    color: #fff;
+    background-color: #0a838b;
+    border-radius: 4rpx;
+    padding: 0rpx 16rpx;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 10rpx;
+}
+
+.input-wrap {
+    width: 80%;
+}
+
+.reset {
+    position: absolute;
+    right: 0rpx;
+    top: 0;
+    height: 100%;
+    padding: 0 20rpx;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #808080;
+    z-index: 9999;
+}
+
+.cover {
+    width: 96rpx;
+    height: 96rpx;
+}
+
+.content {
+    height: 96rpx;
+}
+
+.tab{
+    height: 80rpx;
+    white-space: nowrap;
+}

@@ -1,0 +1,190 @@
+.mt-4,
+.margin-top-sm {
+    margin-top: 8rpx;
+}
+
+.mt-5 {
+    margin-top: 10rpx;
+}
+
+.mt-6 {
+    margin-top: 12rpx;
+}
+
+.mt-10 {
+    margin-top: 20rpx;
+}
+
+.mt-15,
+.margin-top {
+    margin-top: 30rpx;
+}
+
+.mt-20,
+.margin-top-lg {
+    margin-top: 40rpx;
+}
+
+.mt-24 {
+    margin-top: 48rpx;
+}
+
+.mt-40 {
+    margin-top: 80rpx;
+}
+
+.mr-4 {
+    margin-right: 8rpx;
+}
+
+.mr-10 {
+    margin-right: 20rpx;
+}
+
+.mb-5 {
+    margin-bottom: 20rpx;
+}
+
+.mb-10 {
+    margin-bottom: 20rpx;
+}
+
+.ml-4 {
+    margin-left: 8rpx;
+}
+
+.ml-5 {
+    margin-left: 10rpx;
+}
+
+.ml-8 {
+    margin-left: 16rpx;
+}
+
+.ml-10,
+.margin-left-sm {
+    margin-left: 20rpx;
+}
+
+.ml-15,
+.margin-left {
+    margin-left: 30rpx;
+}
+
+.ml-20 {
+    margin-left: 40rpx;
+}
+
+.mx-auto {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.px-4 {
+    padding-left: 8rpx;
+    padding-right: 8rpx;
+}
+
+.px-5 {
+    padding-left: 10rpx;
+    padding-right: 10rpx;
+}
+
+.px-8 {
+    padding-left: 16rpx;
+    padding-right: 16rpx;
+}
+
+.px-10 {
+    padding-left: 20rpx;
+    padding-right: 20rpx;
+}
+
+.px-15 {
+    padding-left: 30rpx;
+    padding-right: 30rpx;
+}
+
+
+
+.py-1 {
+    padding-top: 2rpx;
+    padding-bottom: 2rpx;
+}
+
+
+.py-2 {
+    padding-top: 4rpx;
+    padding-bottom: 4rpx;
+}
+
+.py-4 {
+    padding-top: 8rpx;
+    padding-bottom: 8rpx;
+}
+
+.py-5 {
+    padding-top: 10rpx;
+    padding-bottom: 10rpx;
+}
+
+.py-8 {
+    padding-top: 16rpx;
+    padding-bottom: 16rpx;
+}
+
+.py-10 {
+    padding-top: 20rpx;
+    padding-bottom: 20rpx;
+}
+
+.py-15 {
+    padding-top: 30rpx;
+    padding-bottom: 30rpx;
+}
+
+.py-20 {
+    padding-top: 40rpx;
+    padding-bottom: 40rpx;
+}
+
+.p-5 {
+    padding: 10rpx;
+}
+
+.p-10,
+.padding-sm {
+    padding: 20rpx;
+}
+
+.p-15 {
+    padding: 30rpx;
+}
+
+.p-20,
+.padding {
+    padding: 40rpx;
+}
+
+.pt-10 {
+    padding-top: 20rpx;
+}
+
+.pr-10,
+.padding-right-sm {
+    padding-right: 20rpx;
+}
+
+.pb-6 {
+    padding-bottom: 12rpx;
+}
+
+
+.pb-10 {
+    padding-bottom: 20rpx;
+}
+
+.pl-10,
+.padding-left-sm {
+    padding-left: 20rpx;
+}

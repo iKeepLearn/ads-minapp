@@ -1,0 +1,30 @@
+<view class="bg-brand user-info text-white">
+    <view class="flex align-center">
+        <image class="avatar br-4" src="{{avatar_url || '/images/defaultAvatar.png'}}" bindtap="viewAvatar"></image>
+        <view class="flex flex-column ml-10" catchtap="goUrl" data-url="/pages/setting/index">
+            <view class="font-s-12">{{nick_name||'普通用户'}}</view>
+            <view class="mt-5 text-amber">积分:0</view>
+        </view>
+    </view>
+</view>
+
+<view class="bg-white br-2 mx-auto mt-20 px-10">
+    <view class="flex align-center px-4 menu-item" catchtap="goUrl" data-url="/pages/history/index">
+        <image class="icon" src="/images/doc.svg"></image>
+        <view class="flex align-center justify-between ml-10 flex-grow-2 menu border-bottom">
+            <view class="">我的文档</view>
+            <view class="icon-forward text-grey"></view>
+        </view>
+    </view>
+
+    <view class="flex align-center px-4 relative menu-item">
+        <image class="icon" src="/images/chat.svg"></image>
+        <view class="flex align-center justify-between ml-10 flex-grow-2 menu">
+            <view class="">联系客服</view>
+            <view class="icon-forward text-grey"></view>
+        </view>
+        <button open-type="contact" class="open-btn"></button>
+    </view>
+</view>
+
+<view class="version" catchtap="goAdmin">1.0.2</view>

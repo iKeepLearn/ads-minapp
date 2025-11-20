@@ -1,0 +1,8 @@
+.cover {
+    width: 96rpx;
+    height: 96rpx;
+}
+
+.content {
+    height: 96rpx;
+}

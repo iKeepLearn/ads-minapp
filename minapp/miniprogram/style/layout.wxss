@@ -1,0 +1,172 @@
+.relative {
+    position: relative;
+}
+
+.overhidden {
+    overflow: hidden;
+}
+
+.sticky-top {
+    position: sticky;
+    top: 0;
+    z-index: 999;
+}
+
+.sticky {
+    position: sticky;
+}
+
+.fixed {
+    position: fixed;
+}
+
+.flex {
+    display: flex;
+}
+
+.flex-wrap {
+    flex-wrap: wrap;
+}
+
+.flex-column {
+    flex-direction: column;
+}
+
+.flex-shrink-0 {
+    flex-shrink: 0;
+}
+
+.flex-grow-1 {
+    flex-grow: 1;
+}
+
+.flex-grow-2 {
+    flex-grow: 2;
+}
+
+.justify-center {
+    justify-content: center;
+}
+
+.justify-between {
+    justify-content: space-between;
+}
+
+.justify-around {
+    justify-content: space-around;
+}
+
+.justify-start {
+    justify-content: flex-start;
+}
+
+.justify-end {
+    justify-content: flex-end;
+}
+
+.align-center {
+    align-items: center;
+}
+
+.align-start {
+    align-items: flex-start;
+}
+
+.align-end {
+    align-items: flex-end;
+}
+
+.align-baseline {
+    align-items: baseline;
+}
+
+.justify-items-center {
+    justify-items: center;
+}
+
+.justify-items-stretch {
+    justify-items: stretch;
+}
+
+.space-around {
+    justify-content: space-around;
+}
+
+.grid {
+    display: grid;
+}
+
+.grid-cols-1 {
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+}
+
+.grid-cols-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.grid-cols-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.grid-cols-4 {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.gap-x-4 {
+    column-gap: 8rpx;
+}
+
+.gap-x-8 {
+    column-gap: 16rpx;
+}
+
+.gap-x-15 {
+    column-gap: 30rpx;
+}
+
+.gap-y-10 {
+    row-gap: 20rpx;
+}
+
+.place-items-stretch {
+    place-items: stretch;
+}
+
+.place-content-between {
+    place-content: space-between;
+}
+
+.w-full,
+.full-width {
+    width: 100%;
+}
+
+.h-50 {
+    height: 100rpx;
+}
+
+.h-60 {
+    height: 120rpx;
+}
+
+.h-full,
+.full-height {
+    height: 100%;
+}
+
+.mx-auto {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.box {
+    width: 720rpx;
+}
+
+.shadow {
+    box-shadow: 0 0 20rpx rgba(5, 127, 254, 0.2);
+}
+
+.bottom-0 {
+    bottom: 0;
+}

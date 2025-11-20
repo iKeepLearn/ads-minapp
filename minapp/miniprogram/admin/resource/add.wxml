@@ -1,0 +1,25 @@
+<loading wx:if="{{!isAdmin}}"></loading>
+<block wx:else>
+
+    <view class="p-15 font-s-14 ">
+        <view class="flex align-center justify-between w-full mt-10">
+            <view class="">资源名称:</view>
+            <input class="input  flex-grow-1 text-left bg-gray-300 br-4 ml-10" value="{{name}}"  bindinput="inputName"></input>
+        </view>
+        <view class="flex align-center justify-between w-full mt-10">
+            <view class="flex-shrink-0">资源分类:</view>
+            <picker value="{{index}}" range="{{category}}" range-key="name" bindchange="selecteCategory" style="width:100%;">
+                <view class="input flex-grow-1 text-left bg-gray-300 br-4 ml-10">{{selectedCategoryName||'选择分类'}}</view>
+            </picker>
+        </view>
+        <view class="flex align-center justify-between w-full mt-10">
+            <view class="flex-shrink-0">文件类型:</view>
+            <picker value="{{index}}" range="{{fileType}}" range-key="name" bindchange="selecteFileType" style="width:100%;">
+                <view class="input flex-grow-1 text-left bg-gray-300 br-4 ml-10">{{selectedFileTypeName||'选择类型'}}</view>
+            </picker>
+        </view>
+
+    </view>
+    <button class="mx-auto bg-brand text-white br-4 box mt-20" bind:tap="uploadDoc">上传文件并添加</button>
+
+</block>

@@ -1,0 +1,12 @@
+.input {
+  padding: 10rpx;
+}
+
+.nickname {
+  max-width: 12rem;
+}
+
+.no-list{
+  width: 100rpx;
+  height: 100rpx;
+}

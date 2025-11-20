@@ -1,0 +1,51 @@
+.loading-container {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.square-container {
+    width: 100rpx;
+    height: 100rpx;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.square {
+    width: 50rpx;
+    height: 50rpx;
+    background-color: #9ca3af;
+    animation: loading 1.5s infinite ease-out;
+}
+
+.square:nth-child(1) {
+    animation-delay: 0s;
+}
+
+.square:nth-child(3) {
+    animation-delay: 0.375s;
+}
+
+.square:nth-child(4) {
+    animation-delay: 0.75s;
+}
+
+.square:nth-child(2) {
+    animation-delay: 1.125s;
+}
+
+@keyframes loading {
+    0% {
+        opacity: 0;
+    }
+
+    50% {
+        opacity: 0.25;
+    }
+
+    75% {
+        opacity: 0.75;
+    }
+}

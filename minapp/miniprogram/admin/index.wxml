@@ -1,0 +1,11 @@
+<loading wx:if="{{!isAdmin}}"></loading>
+<block wx:else>
+    <view class="box bg-white br-2 mx-auto mt-20">
+        <view class="flex align-center justify-between ml-10 flex-grow-2 menu border-bottom" catchtap="goUrl" data-url="/admin/resource/index">
+            <view class="">文档管理</view>
+            <view class="mr-10">></view>
+        </view>
+
+    </view>
+
+</block>

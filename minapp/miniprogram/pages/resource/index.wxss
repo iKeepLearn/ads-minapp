@@ -1,0 +1,5 @@
+.icon {
+    width: 240rpx;
+    height: 240rpx;
+}
+

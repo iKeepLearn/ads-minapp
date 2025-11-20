@@ -1,0 +1,10 @@
+.box {
+  width: 94%;
+}
+
+.menu {
+  color: #707070;
+  opacity: 0.8;
+  height: 80rpx;
+  font-size: 32rpx;
+}

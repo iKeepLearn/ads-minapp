@@ -1,0 +1,10 @@
+<view class="flex flex-column align-center mt-20">
+    <image class="icon" src="{{detail.icon}}"></image>
+    <view class="mt-20 font-s-20 font-w-700 px-10 text-center">{{detail.name}}</view>
+    <view class="flex align-center justify-between mt-10">
+        <view class="">上传时间: {{detail.createTime}}</view>
+        <view class="ml-4">文件大小: {{detail.fileSize}}</view>
+    </view>
+</view>
+
+<button class="mx-auto bg-brand text-white br-4 box mt-20" bind:tap="viewDoc">下载文件</button>

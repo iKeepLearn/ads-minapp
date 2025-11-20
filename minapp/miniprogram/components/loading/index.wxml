@@ -1,0 +1,9 @@
+<view class="loading-container">
+    <view class="square-container">
+        <view class="square"></view>
+        <view class="square"></view>
+        <view class="square"></view>
+        <view class="square"></view>
+    </view>
+</view>
+

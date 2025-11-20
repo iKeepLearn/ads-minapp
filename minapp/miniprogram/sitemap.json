@@ -1,0 +1,7 @@
+{
+  "desc": "文档下载",
+  "rules": [{
+  "action": "allow",
+  "page": "*"
+  }]
+}
