@@ -1,0 +1,10 @@
+app:
+  port: 8000                                                                       # 服务运行端口
+  jwt_token: "AKIDuhLsAKIDuhLs"                                                    # JWT Token 加密随机字符串
+  database_url: "postgresql://postgres:postgrespassword@localhost:5432/wdxz"       # PostgreSQL 连接地址
+  upload_path: "/tmp/files"                                                        # 文件上传保存目录
+        
+minapp:        
+  secret_id: "AKIDuhLs"                      # 小程序开发 SecretId
+  secret_key: "dGnCj8"                       # 小程序开发 SecretKey
+ 
